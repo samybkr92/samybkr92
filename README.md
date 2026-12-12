@@ -21,12 +21,11 @@
 I'm based in Béjaïa, Algeria, and I'm going to specialise in **IoT**. I like building things, from full-stack websites to Notion-based workflows, and I'm always exploring new tools to work smarter.
 
 **Currently working on:**
+-vice : an app that help students go generate an organised courses and exercises and help them in exam prep
+-Akira : an anti-retour platform designated to e-commerce companies 
+-CursedESTIN : an horror game at ESTIN campus 
 
-- 🥊 **Prompt Arena**: send one prompt to 8 AI models and compare the results side by side (bring-your-own API key)
-- 🛍️ **Print-on-demand SaaS**: a Shopify app for DTF / custom clothing sellers
-- 📬 **ESTIN Inbox Organizer**: auto-sorts TDs, cours and exams using n8n + Claude API
-- 👕 **Verso**: my streetwear / vintage brand
-- 🧠 **Notion systems**: structured daily and productivity setups
+
 
 ---
 
