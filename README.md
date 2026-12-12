@@ -1,62 +1,93 @@
-[README2.md](https://github.com/user-attachments/files/36271286/README2.md)
 <!-- github.com/samybkr92/samybkr92 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:ff6b35,100:3a1c71&height=200&section=header&text=Samy%20Boubekeur&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%40%20ESTIN%20%C2%B7%20Web%20Developer%20%C2%B7%20UI%2FUX%20%C2%B7%20Notion%20Systems&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:7f1d1d,100:dc2626&height=210&section=header&text=SAMY%20BOUBEKEUR&fontSize=46&fontColor=f4f4f5&fontAlignY=38&desc=CS%20STUDENT%20%E2%80%A2%20BUILDER%20%E2%80%A2%20UI%2FUX&descAlignY=60&descSize=15" width="100%" />
 
-<p>
-  <a href="https://www.linkedin.com/in/samy-boubekeur"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/samybkr92"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<a href="https://www.linkedin.com/in/samy-boubekeur"><img src="https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=ef4444" /></a>
+<a href="https://github.com/samybkr92"><img src="https://img.shields.io/badge/GITHUB-18181b?style=for-the-badge&logo=github&logoColor=f4f4f5" /></a>
 
 </div>
 
 ---
 
-### Hey there! I'm Samy 👋
+### Hey, I'm Samy 👋
 
-**CS Student @ ESTIN (3rd year, Cycle Ingénieur)** · Web Developer · UI/UX · Notion Systems & Productivity
+**Computer Science student at ESTIN · 3rd year, engineering cycle**  
+Based in Béjaïa, Algeria, with a planned specialization in **IoT**.
 
-I'm based in Béjaïa, Algeria, and I'm going to specialise in **IoT**. I like building things, from full-stack websites to Notion-based workflows, and I'm always exploring new tools to work smarter.
+I enjoy shaping useful ideas into full-stack products, thoughtful interfaces, and practical productivity systems. I’m always learning, building, and finding better ways to work.
 
-**Currently working on:**
--vice : an app that help students go generate an organised courses and exercises and help them in exam prep
--Akira : an anti-retour platform designated to e-commerce companies 
--CursedESTIN : an horror game at ESTIN campus 
-
-
+> **Currently building**
+> - **vice** — a student learning app for organized courses, exercises, and exam preparation
+> - **AKIRA** — an anti-return platform designed for e-commerce companies
+> - **ESTIN-horror** — a horror game set on the ESTIN campus
 
 ---
 
-### 🛠️ Tech playground
+### Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [vice](https://github.com/samybkr92/vice)
+Student learning and exam-prep app, built to bring courses and exercises together.
+
+</td>
+<td width="50%" valign="top">
+
+#### [AKIRA](https://github.com/samybkr92/AKIRA)
+A platform for e-commerce teams to help manage product returns.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [ESTIN-horror](https://github.com/samybkr92/ESTIN-horror)
+A campus-set horror game project.
+
+</td>
+<td width="50%" valign="top">
+
+#### [Dourousnet](https://github.com/samybkr92/dourousnet)
+An education-focused project.
+
+</td>
+</tr>
+</table>
+
+---
+
+### Toolkit
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Notion](https://img.shields.io/badge/Notion-0d1117?style=for-the-badge&logo=notion&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=F24E1E)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=nextdotjs&logoColor=f4f4f5)
+![React](https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=ef4444)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=f4f4f5)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-18181b?style=for-the-badge&logo=tailwindcss&logoColor=a1a1aa)
+![Supabase](https://img.shields.io/badge/Supabase-18181b?style=for-the-badge&logo=supabase&logoColor=ef4444)
+![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=f4f4f5)
+![Notion](https://img.shields.io/badge/Notion-18181b?style=for-the-badge&logo=notion&logoColor=f4f4f5)
+![Figma](https://img.shields.io/badge/Figma-18181b?style=for-the-badge&logo=figma&logoColor=ef4444)
+![Git](https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git&logoColor=a1a1aa)
 
 </div>
 
 ---
 
-### 📊 GitHub stats
+### GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=samybkr92&show_icons=true&theme=transparent&title_color=ff6b35&icon_color=ff6b35&text_color=c9d1d9&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samybkr92&layout=compact&theme=transparent&title_color=ff6b35&text_color=c9d1d9&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=samybkr92&show_icons=true&bg_color=09090b&title_color=ef4444&icon_color=ef4444&text_color=d4d4d8&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samybkr92&layout=compact&bg_color=09090b&title_color=ef4444&text_color=d4d4d8&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=samybkr92&theme=transparent&ring=ff6b35&fire=ff6b35&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samybkr92&background=09090b&ring=ef4444&fire=ef4444&currStreakLabel=d4d4d8&sideLabels=a1a1aa&currStreakNum=f4f4f5&sideNums=f4f4f5&dates=71717a&hide_border=true" />
 
 </div>
 
@@ -64,6 +95,6 @@ I'm based in Béjaïa, Algeria, and I'm going to specialise in **IoT**. I like b
 
 <div align="center">
 
-*Build things. Work smarter.*
+*Build with intent. Keep getting better.*
 
 </div>
