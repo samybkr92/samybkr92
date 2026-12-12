@@ -1,42 +1,39 @@
-<!-- Samy Boubekeur · GitHub profile -->
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,45:18181b,100:7f1d1d&height=230&section=header&text=SAMY%20BOUBEKEUR&fontSize=54&fontColor=f4f4f5&fontAlignY=43&desc=ENGINEERING%20STUDENT%20%2F%20PRODUCT%20BUILDER&descSize=14&descAlignY=68" alt="Samy Boubekeur — engineering student and product builder" />
-  <br/>
-  <a href="https://www.linkedin.com/in/samy-boubekeur"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-18181b?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://github.com/samybkr92"><img src="https://img.shields.io/badge/GITHUB-PROFILE-18181b?style=for-the-badge&logo=github&logoColor=f4f4f5" alt="GitHub" /></a>
-</div>
+
+<img src="./assets/profile-banner.svg" width="100%" alt="Samy Boubekeur — Computer Science student and product builder" />
 
 <br/>
 
+<a href="https://www.linkedin.com/in/samy-boubekeur"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-18181b?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/samybkr92?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-18181b?style=for-the-badge&logo=github&logoColor=f4f4f5" alt="Projects" /></a>
+
+</div>
+
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-### 01 / A little about me
+### ABOUT / 01
 
-# Hey, I'm Samy. 
+## Hey, I'm Samy 👋
 
-I’m a **third-year Computer Science engineering student at ESTIN**, based in **Béjaïa, Algeria**.
+Third-year **Computer Science engineering student at ESTIN**, based in **Béjaïa, Algeria**.
 
-I like turning ambitious ideas into useful digital products: from the first sketch and interface to the working application. I’m especially interested in **web development, UI/UX, productivity systems, and IoT**.
-
-**Current direction**  
-Studying toward an IoT specialization and building products with friends.
+I like taking an idea from rough sketch to a working product. My interests are **web development, UI/UX, productivity systems, and IoT**. I’m currently studying toward an IoT specialization.
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="top">
 
-### NOW / IN PROGRESS
+### RIGHT NOW / 02
 
-**vice**  
-A student companion for organized courses, exercises, and exam prep.
+**VICE**  
+Helping students organize courses, exercises, and exam prep.
 
 **AKIRA**  
 An anti-return platform for e-commerce companies.
 
-**ESTIN-horror**  
+**ESTIN-HORROR**  
 A horror game set on the ESTIN campus.
 
 </td>
@@ -45,46 +42,49 @@ A horror game set on the ESTIN campus.
 
 ---
 
-### 02 / Selected work
+### SELECTED WORK / 03
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [VICE ↗](https://github.com/samybkr92/vice)
+#### [01 — VICE ↗](https://github.com/samybkr92/vice)
 
-A learning app designed to help students organize course material, practice with exercises, and prepare for exams.
+A student learning companion for organized courses, exercises, and exam preparation.
 
-*STUDENT TOOLS* &nbsp; *PRODUCT*
+<img src="https://img.shields.io/badge/STUDENT%20TOOLS-7f1d1d?style=flat-square" />
+<img src="https://img.shields.io/badge/PRODUCT-27272a?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
 
-#### [AKIRA ↗](https://github.com/samybkr92/AKIRA)
+#### [02 — AKIRA ↗](https://github.com/samybkr92/AKIRA)
 
-A platform for e-commerce companies focused on handling product returns.
+A returns-focused platform designed for e-commerce companies.
 
-*E-COMMERCE* &nbsp; *PLATFORM*
+<img src="https://img.shields.io/badge/E--COMMERCE-7f1d1d?style=flat-square" />
+<img src="https://img.shields.io/badge/PLATFORM-27272a?style=flat-square" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [ESTIN-HORROR ↗](https://github.com/samybkr92/ESTIN-horror)
+#### [03 — ESTIN-HORROR ↗](https://github.com/samybkr92/ESTIN-horror)
 
-A horror game rooted in the ESTIN campus.
+A horror game built around the ESTIN campus.
 
-*GAME* &nbsp; *STORY*
+<img src="https://img.shields.io/badge/GAME-7f1d1d?style=flat-square" />
+<img src="https://img.shields.io/badge/STORY-27272a?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
 
-#### [Dourousnet ↗](https://github.com/samybkr92/dourousnet)
+#### [04 — DOUROUSNET ↗](https://github.com/samybkr92/dourousnet)
 
 An education-focused project.
 
-*EDUCATION*
+<img src="https://img.shields.io/badge/EDUCATION-7f1d1d?style=flat-square" />
 
 </td>
 </tr>
@@ -92,36 +92,38 @@ An education-focused project.
 
 ---
 
-### 03 / Tools I reach for
+### TOOLKIT / 04
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/NEXT.JS-18181b?style=flat-square&logo=nextdotjs&logoColor=f4f4f5" />
-<img src="https://img.shields.io/badge/REACT-18181b?style=flat-square&logo=react&logoColor=ef4444" />
-<img src="https://img.shields.io/badge/TYPESCRIPT-18181b?style=flat-square&logo=typescript&logoColor=f4f4f5" />
-<img src="https://img.shields.io/badge/TAILWIND-18181b?style=flat-square&logo=tailwindcss&logoColor=a1a1aa" />
-<img src="https://img.shields.io/badge/SUPABASE-18181b?style=flat-square&logo=supabase&logoColor=ef4444" />
-<img src="https://img.shields.io/badge/PYTHON-18181b?style=flat-square&logo=python&logoColor=f4f4f5" />
-<img src="https://img.shields.io/badge/NOTION-18181b?style=flat-square&logo=notion&logoColor=f4f4f5" />
-<img src="https://img.shields.io/badge/FIGMA-18181b?style=flat-square&logo=figma&logoColor=ef4444" />
-<img src="https://img.shields.io/badge/GIT-18181b?style=flat-square&logo=git&logoColor=a1a1aa" />
+<img src="https://img.shields.io/badge/NEXT.JS-18181b?style=for-the-badge&logo=nextdotjs&logoColor=f4f4f5" />
+<img src="https://img.shields.io/badge/REACT-18181b?style=for-the-badge&logo=react&logoColor=ef4444" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-18181b?style=for-the-badge&logo=typescript&logoColor=f4f4f5" />
+<img src="https://img.shields.io/badge/TAILWIND-18181b?style=for-the-badge&logo=tailwindcss&logoColor=a1a1aa" />
+<img src="https://img.shields.io/badge/SUPABASE-18181b?style=for-the-badge&logo=supabase&logoColor=ef4444" />
+<img src="https://img.shields.io/badge/PYTHON-18181b?style=for-the-badge&logo=python&logoColor=f4f4f5" />
+<img src="https://img.shields.io/badge/NOTION-18181b?style=for-the-badge&logo=notion&logoColor=f4f4f5" />
+<img src="https://img.shields.io/badge/FIGMA-18181b?style=for-the-badge&logo=figma&logoColor=ef4444" />
+<img src="https://img.shields.io/badge/GIT-18181b?style=for-the-badge&logo=git&logoColor=a1a1aa" />
 
 </div>
 
 ---
 
-### 04 / Activity
+### GITHUB / 05
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samybkr92&show_icons=true&hide_border=true&bg_color=09090b&title_color=ef4444&icon_color=ef4444&text_color=d4d4d8&rank_icon=github" alt="GitHub stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samybkr92&layout=compact&hide_border=true&bg_color=09090b&title_color=ef4444&text_color=d4d4d8" alt="Most used languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samybkr92&hide_border=true&background=09090b&ring=ef4444&fire=ef4444&currStreakLabel=d4d4d8&sideLabels=a1a1aa&currStreakNum=f4f4f5&sideNums=f4f4f5&dates=71717a" alt="GitHub contribution streak" />
-</div>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=samybkr92&show_icons=true&hide_border=true&bg_color=09090b&title_color=ef4444&icon_color=ef4444&text_color=d4d4d8&rank_icon=github" alt="GitHub statistics" />
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samybkr92&layout=compact&hide_border=true&bg_color=09090b&title_color=ef4444&text_color=d4d4d8" alt="Most used languages" />
 
 <br/>
 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samybkr92&hide_border=true&background=09090b&ring=ef4444&fire=ef4444&currStreakLabel=d4d4d8&sideLabels=a1a1aa&currStreakNum=f4f4f5&sideNums=f4f4f5&dates=71717a" alt="GitHub contribution streak" />
+
+</div>
+
 <div align="center">
-  <sub>DESIGNED IN ALGERIA &nbsp;·&nbsp; BUILT ONE IDEA AT A TIME</sub>
+<sub>BEJAÏA, ALGERIA &nbsp;·&nbsp; BUILDING WHAT'S NEXT</sub>
 </div>
