@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/profile-banner.svg" width="100%" alt="Hand-drawn dimensional red and charcoal banner for Samy Boubekeur" />
+<img src="./assets/profile-banner.jpg" width="100%" alt="Custom banner using your contour and RGB images, with Bodoni typography" />
 </div>
 
 <div align="center">
