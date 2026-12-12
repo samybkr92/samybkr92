@@ -16,7 +16,7 @@
 
 ### 01 / A little about me
 
-# Hey, I'm Samy. 👋
+# Hey, I'm Samy. 
 
 I’m a **third-year Computer Science engineering student at ESTIN**, based in **Béjaïa, Algeria**.
 
