@@ -14,35 +14,44 @@ I study Computer Science at **ESTIN** in Béjaïa, Algeria. Most of my projects 
 
 ## Projects
 
-<sub>01 &nbsp; / &nbsp; STUDY TOOLS</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [vice ↗](https://github.com/samybkr92/vice)
+<strong>01 / LEARNING SYSTEMS</strong><br><br>
+<a href="https://github.com/samybkr92/vice"><strong>vice ↗</strong></a><br><br>
+Turns your own lectures, TDs, and past exams into a focused study plan, practice sets, and a revision book built around what your course actually tests.<br><br>
+<sub>STUDY · PRACTICE · REVISION</sub>
 
-Turns a student’s own lectures, TDs, and past exams into a study book, practice sets, and a plan grounded in what those papers actually test.
+</td>
+<td width="50%" valign="top">
 
----
+<strong>02 / ALGERIAN COMMERCE</strong><br><br>
+<a href="https://github.com/samybkr92/AKIRA"><strong>AKIRA ↗</strong></a><br><br>
+A merchant workspace for cash-on-delivery: recover missed orders, confirm deliveries, read wilaya-level patterns, and handle returns.<br><br>
+<sub>ORDERS · DELIVERY · OPERATIONS</sub>
 
-<sub>02 &nbsp; / &nbsp; ALGERIAN E-COMMERCE</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### [AKIRA ↗](https://github.com/samybkr92/AKIRA)
+<strong>03 / PERSONAL SYSTEM</strong><br><br>
+<a href="https://github.com/samybkr92/Cadence"><strong>Cadence ↗</strong></a><br><br>
+A weekly command center that brings tasks, study, habits, workouts, meals, groceries, budget, reading, and goals into one place.<br><br>
+<sub>PLAN · TRACK · RESET</sub>
 
-Merchant tools for Algeria’s cash-on-delivery workflow: order recovery, confirmation, wilaya-level delivery intelligence, and returns.
+</td>
+<td width="50%" valign="top">
 
----
+<strong>04 / CAMPUS AFTER DARK</strong><br><br>
+<a href="https://github.com/samybkr92/ESTIN-horror"><strong>ESTIN-horror ↗</strong></a><br><br>
+A first-person horror game set on ESTIN’s real campus, with buildings modelled in Blender from open map data.<br><br>
+<sub>3D · BLENDER · FIRST PERSON</sub>
 
-<sub>03 &nbsp; / &nbsp; PERSONAL WORKSPACE</sub>
-
-### [Cadence ↗](https://github.com/samybkr92/Cadence)
-
-One workspace for the week: tasks, study timetable, habit grids, workouts, meals, groceries, budget, reading, and goals.
-
----
-
-<sub>04 &nbsp; / &nbsp; 3D GAME</sub>
-
-### [ESTIN-horror ↗](https://github.com/samybkr92/ESTIN-horror)
-
-A first-person horror game on ESTIN’s real campus. The buildings are modelled in Blender from open map data.
+</td>
+</tr>
+</table>
 
 ## Toolkit
 
