@@ -56,7 +56,7 @@ A first-person horror game set on ESTIN’s real campus, with buildings modelled
 ## Toolkit
 
 <div align="center">
-  <img src="./assets/toolkit-panel.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Web: React, Next.js, Vite, Tailwind CSS. Data: PostgreSQL, Prisma, SQLite, Supabase. Design and workflow: Figma, Git, Notion." />
+  <img src="./assets/toolkit-panel.svg" width="100%" alt="A red and charcoal isometric toolkit console connecting languages, data, web, and workflow tools." />
 </div>
 
 ## Activity
