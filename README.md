@@ -14,43 +14,43 @@ I study Computer Science at **ESTIN** in Béjaïa, Algeria. Most of my projects 
 
 ## Projects
 
+<sub>FOUR THINGS I’M BUILDING — FOR STUDY, WORK, AND PLAY</sub>
+
 <table>
+<tr><td colspan="2">
+
+<sub>01 &nbsp; / &nbsp; PERSONAL SYSTEM · WEEKLY PLANNING</sub>
+<h3><a href="https://github.com/samybkr92/Cadence">Cadence ↗</a></h3>
+A home base for the moving parts of a week: tasks and study alongside habits, workouts, meals, groceries, budget, reading, and goals. One place to plan it, track it, and start fresh.
+<br><br><sub>PLAN YOUR WEEK &nbsp; · &nbsp; KEEP YOUR ROUTINE VISIBLE</sub>
+
+</td></tr>
 <tr>
 <td width="50%" valign="top">
 
-<strong>01 / LEARNING SYSTEMS</strong><br><br>
-<a href="https://github.com/samybkr92/vice"><strong>vice ↗</strong></a><br><br>
-Turns your own lectures, TDs, and past exams into a focused study plan, practice sets, and a revision book built around what your course actually tests.<br><br>
-<sub>STUDY · PRACTICE · REVISION</sub>
+<sub>02 &nbsp; / &nbsp; STUDY FROM YOUR OWN MATERIAL</sub>
+<h3><a href="https://github.com/samybkr92/vice">vice ↗</a></h3>
+Lectures, TDs, and past exams become a study book, targeted practice, and a revision plan based on what the course actually tests.
+<br><br><sub>LEARN &nbsp; · &nbsp; PRACTISE &nbsp; · &nbsp; REVISE</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<strong>02 / ALGERIAN COMMERCE</strong><br><br>
-<a href="https://github.com/samybkr92/AKIRA"><strong>AKIRA ↗</strong></a><br><br>
-A merchant workspace for cash-on-delivery: recover missed orders, confirm deliveries, read wilaya-level patterns, and handle returns.<br><br>
-<sub>ORDERS · DELIVERY · OPERATIONS</sub>
+<sub>03 &nbsp; / &nbsp; BUILT FOR ALGERIAN COMMERCE</sub>
+<h3><a href="https://github.com/samybkr92/AKIRA">AKIRA ↗</a></h3>
+Cash-on-delivery operations for merchants: follow up missed orders, confirm deliveries, spot wilaya-level patterns, and manage returns.
+<br><br><sub>ORDERS &nbsp; · &nbsp; DELIVERY &nbsp; · &nbsp; RETURNS</sub>
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
+<tr><td colspan="2">
 
-<strong>03 / PERSONAL SYSTEM</strong><br><br>
-<a href="https://github.com/samybkr92/Cadence"><strong>Cadence ↗</strong></a><br><br>
-A weekly command center that brings tasks, study, habits, workouts, meals, groceries, budget, reading, and goals into one place.<br><br>
-<sub>PLAN · TRACK · RESET</sub>
+<sub>04 &nbsp; / &nbsp; A FAMILIAR CAMPUS, AFTER DARK</sub>
+<h3><a href="https://github.com/samybkr92/ESTIN-horror">ESTIN-horror ↗</a></h3>
+A first-person horror game on ESTIN’s real campus. Its buildings are modelled in Blender using open map data.
+<br><br><sub>FIRST PERSON &nbsp; · &nbsp; BLENDER &nbsp; · &nbsp; ESTIN</sub>
 
-</td>
-<td width="50%" valign="top">
-
-<strong>04 / CAMPUS AFTER DARK</strong><br><br>
-<a href="https://github.com/samybkr92/ESTIN-horror"><strong>ESTIN-horror ↗</strong></a><br><br>
-A first-person horror game set on ESTIN’s real campus, with buildings modelled in Blender from open map data.<br><br>
-<sub>3D · BLENDER · FIRST PERSON</sub>
-
-</td>
-</tr>
+</td></tr>
 </table>
 
 ## Toolkit
