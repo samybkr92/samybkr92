@@ -46,17 +46,9 @@ A first-person horror game on ESTIN’s real campus. The buildings are modelled 
 
 ## Toolkit
 
-**LANGUAGES**  
-![TypeScript](https://img.shields.io/badge/TypeScript-252525?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-252525?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=3776AB)
-
-**WEB**  
-![React](https://img.shields.io/badge/React-252525?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-252525?style=flat-square&logo=nextdotjs&logoColor=F5F5F5) ![Vite](https://img.shields.io/badge/Vite-252525?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-252525?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-
-**DATA**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252525?style=flat-square&logo=postgresql&logoColor=4169E1) ![Prisma](https://img.shields.io/badge/Prisma-252525?style=flat-square&logo=prisma&logoColor=5A67D8) ![SQLite](https://img.shields.io/badge/SQLite-252525?style=flat-square&logo=sqlite&logoColor=003B57) ![Supabase](https://img.shields.io/badge/Supabase-252525?style=flat-square&logo=supabase&logoColor=3FCF8E)
-
-**DESIGN & WORKFLOW**  
-![Figma](https://img.shields.io/badge/Figma-252525?style=flat-square&logo=figma&logoColor=F24E1E) ![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=F05032) ![Notion](https://img.shields.io/badge/Notion-252525?style=flat-square&logo=notion&logoColor=F5F5F5)
+<div align="center">
+  <img src="./assets/toolkit-panel.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Web: React, Next.js, Vite, Tailwind CSS. Data: PostgreSQL, Prisma, SQLite, Supabase. Design and workflow: Figma, Git, Notion." />
+</div>
 
 ## Activity
 
