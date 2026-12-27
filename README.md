@@ -14,56 +14,40 @@
 
 <br/>
 
-<sub>01 &nbsp;/&nbsp; ABOUT</sub>
+<div align="center">
+  <img src="./assets/about-panel.svg" width="100%" alt="About Me: CS student at ESTIN (1CS / 3rd year) in Béjaïa, Algeria. Specializing in IoT, with a hands-on focus on web development, automation, and productivity systems." />
+</div>
 
-## About Me
-
-<table>
-  <tr>
-    <td width="68%" valign="middle">
-      <strong>CS student at ESTIN</strong> (1CS / 3rd year) &nbsp;·&nbsp; <sub>Béjaïa, Algeria</sub>
-      <br/><br/>
-      Specializing in <strong>IoT</strong>, with a hands-on focus on <strong>web development</strong>, <strong>automation</strong>, and <strong>productivity systems</strong>. I enjoy building practical things from scratch — from full-stack web apps like <strong>vice</strong>, <strong>AKIRA</strong>, <strong>Cadence</strong>, and <strong>Raserz</strong> to custom <strong>Notion</strong> workflows.
-      <br/><br/>
-      Always exploring new tools and systems to build cleaner and work smarter.
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/sticker-saturn.png" width="210" alt="Monochrome ink ringed planet sticker" />
-    </td>
-  </tr>
-</table>
+<br/>
 
 <p align="center">
-  <img src="./assets/divider.png" width="100%" height="6" alt="" />
+  <img src="./assets/divider.png" width="100%" height="5" alt="" />
 </p>
 
-<sub>02 &nbsp;/&nbsp; SELECTED WORK</sub>
+<br/>
 
-## Top Projects
+<div align="center">
+  <img src="./assets/projects-header.svg" width="100%" alt="02 / Selected Work — Top Projects" />
+</div>
 
-<table>
-  <tr>
-    <td width="72%" valign="middle">
-      <a href="https://github.com/samybkr92/vice"><img src="./assets/tag-vice.svg" height="22" alt="vice" align="absmiddle" /></a>
-      &nbsp;&nbsp;Turns lectures, TDs, and past exams into a study book, practice sets, and a focused plan. &nbsp;·&nbsp; <a href="https://vice-two.vercel.app"><strong>Live ↗</strong></a>
-      <br/><br/>
-      <a href="https://github.com/samybkr92/AKIRA"><img src="./assets/tag-akira.svg" height="22" alt="AKIRA" align="absmiddle" /></a>
-      &nbsp;&nbsp;Merchant tools for Algeria’s COD workflow: order recovery, confirmation, and returns. &nbsp;·&nbsp; <a href="https://akira-snowy-delta.vercel.app"><strong>Live ↗</strong></a>
-      <br/><br/>
-      <a href="https://github.com/samybkr92/Cadence"><img src="./assets/tag-cadence.svg" height="22" alt="Cadence" align="absmiddle" /></a>
-      &nbsp;&nbsp;One weekly workspace for tasks, study timetables, habits, workouts, meals, and budget. &nbsp;·&nbsp; <a href="https://cadence-rho-lovat.vercel.app"><strong>Live ↗</strong></a>
-      <br/><br/>
-      <a href="https://github.com/samybkr92/Raserz"><img src="./assets/tag-raserz.svg" height="22" alt="Raserz" align="absmiddle" /></a>
-      &nbsp;&nbsp;Arcade street racing across 31 real places — 20 rivals, 19 cars, cups, and installable PWA. &nbsp;·&nbsp; <a href="https://raserz.vercel.app"><strong>Live ↗</strong></a>
-      <br/><br/>
-      <a href="https://github.com/samybkr92/ESTIN-horror"><img src="./assets/tag-estin-horror.svg" height="22" alt="ESTIN-horror" align="absmiddle" /></a>
-      &nbsp;&nbsp;First-person horror game on ESTIN’s real campus, modelled in Blender from open maps. &nbsp;·&nbsp; <sub>Private</sub>
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="./assets/sticker-flame.png" width="165" alt="Monochrome ink flame sticker" />
-    </td>
-  </tr>
-</table>
+<br/>
+
+**[vice](https://github.com/samybkr92/vice)** &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; [Live ↗](https://vice-two.vercel.app)  
+Turns lectures, TDs, and past exams into a study book, practice sets, and a focused plan.
+
+**[AKIRA](https://github.com/samybkr92/AKIRA)** &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; [Live ↗](https://akira-snowy-delta.vercel.app)  
+Merchant tools for Algeria’s COD workflow: order recovery, confirmation, and returns.
+
+**[Cadence](https://github.com/samybkr92/Cadence)** &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; [Live ↗](https://cadence-rho-lovat.vercel.app)  
+One weekly workspace for tasks, study timetables, habits, workouts, meals, and budget.
+
+**[Raserz](https://github.com/samybkr92/Raserz)** &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; [Live ↗](https://raserz.vercel.app)  
+Arcade street racing across 31 real places — 20 rivals, 19 cars, cups, and installable PWA.
+
+**[ESTIN-horror](https://github.com/samybkr92/ESTIN-horror)** &nbsp;·&nbsp; `Python / Blender` &nbsp;·&nbsp; <sub>Private</sub>  
+First-person horror game on ESTIN’s real campus, modelled in Blender from open maps.
+
+<br/>
 
 <details>
   <summary><sub><strong>MORE SHIPPED &amp; LIVE DEPLOYMENTS</strong></sub></summary>
@@ -83,22 +67,16 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/divider.png" width="100%" height="6" alt="" />
+  <img src="./assets/divider.png" width="100%" height="5" alt="" />
 </p>
 
-<sub>03 &nbsp;/&nbsp; STACK</sub>
-
-## Toolkit
+<br/>
 
 <div align="center">
   <img src="./assets/toolkit-panel.svg" width="100%" alt="Toolkit panel listing Languages (TypeScript, JavaScript, Python), Frontend (React, Next.js, Vite, Tailwind CSS), Data and API (PostgreSQL, Prisma, SQLite, Supabase, Node.js), and Craft and Ops (Figma, Blender, Git, Vercel, Notion)." />
 </div>
 
 <br/>
-
-<sub>04 &nbsp;/&nbsp; CONTRIBUTIONS</sub>
-
-## Activity
 
 <div align="center">
   <img src="./assets/activity-panel.svg" width="100%" alt="GitHub activity heatmap and language breakdown: 1,103 contributions in 2026 (1,042 public via API), 68 active days, 9-day best streak." />
@@ -107,7 +85,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/divider.png" width="100%" height="6" alt="" />
+  <img src="./assets/divider.png" width="100%" height="5" alt="" />
 </p>
 
 <div align="center">
