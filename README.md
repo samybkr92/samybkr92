@@ -92,11 +92,7 @@
 ## Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/ef4444/samybkr92" width="100%" alt="GitHub contribution calendar" />
-  <br/><br/>
-  <img height="156" src="https://github-readme-stats.vercel.app/api?username=samybkr92&show_icons=true&hide_border=true&bg_color=0b0b0d&title_color=f4f4f5&icon_color=ef4444&text_color=a1a1aa&hide=contribs" alt="GitHub statistics" />
-  &nbsp;
-  <img height="156" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samybkr92&layout=compact&hide_border=true&bg_color=0b0b0d&title_color=f4f4f5&text_color=a1a1aa" alt="Most used languages" />
+  <img src="./assets/activity-panel.svg" width="100%" alt="GitHub activity heatmap and language breakdown: 1,042 contributions, 1,022 commits, 68 active days, 9-day best streak across the last 12 months." />
 </div>
 
 <br/>
