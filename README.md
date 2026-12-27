@@ -92,7 +92,7 @@
 ## Activity
 
 <div align="center">
-  <img src="./assets/activity-panel.svg" width="100%" alt="GitHub activity heatmap and language breakdown: 1,042 contributions, 1,022 commits, 68 active days, 9-day best streak across the last 12 months." />
+  <img src="./assets/activity-panel.svg" width="100%" alt="GitHub activity heatmap and language breakdown: 1,103 contributions in 2026 (1,042 public via API), 68 active days, 9-day best streak." />
 </div>
 
 <br/>
