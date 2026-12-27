@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.jpg" width="100%" alt="Abstract violet, cobalt blue, and cyan-teal liquid gradient banner" />
+  <img src="./assets/profile-banner.jpg" width="100%" alt="Monochrome abstract liquid gradient banner" />
 </div>
 
 <br/>
@@ -16,19 +16,19 @@
 
 <sub>01 &nbsp;/&nbsp; ABOUT</sub>
 
-## Hey there — I'm Samy
+## About Me
 
 <table>
   <tr>
     <td width="68%" valign="middle">
-      <strong>Computer Science @ ESTIN</strong> &nbsp;·&nbsp; <sub>Béjaïa, Algeria</sub>
+      <strong>CS student at ESTIN</strong> (1CS / 3rd year) &nbsp;·&nbsp; <sub>Béjaïa, Algeria</sub>
       <br/><br/>
-      I build ideas from scratch — web software, sharp interfaces, browser games, and practical tools for Algerian students and e-commerce.
+      Specializing in <strong>IoT</strong>, with a hands-on focus on <strong>web development</strong>, <strong>automation</strong>, and <strong>productivity systems</strong>. I enjoy building practical things from scratch — from full-stack web apps like <strong>vice</strong>, <strong>AKIRA</strong>, <strong>Cadence</strong>, and <strong>Raserz</strong> to custom <strong>Notion</strong> workflows.
       <br/><br/>
-      Currently shipping <strong>vice</strong> (exam-grounded study workspace), <strong>AKIRA</strong> (COD merchant tools), <strong>Cadence</strong> (personal weekly hub), and <strong>Raserz</strong> (arcade street racing PWA).
+      Always exploring new tools and systems to build cleaner and work smarter.
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./assets/sticker-saturn.png" width="210" alt="Ink-style ringed planet sticker with cyan and violet accents" />
+      <img src="./assets/sticker-saturn.png" width="210" alt="Monochrome ink ringed planet sticker" />
     </td>
   </tr>
 </table>
@@ -60,7 +60,7 @@
       &nbsp;&nbsp;First-person horror game on ESTIN’s real campus, modelled in Blender from open maps. &nbsp;·&nbsp; <sub>Private</sub>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/sticker-flame.png" width="165" alt="Dark ink flame sticker with violet, blue, and cyan energy" />
+      <img src="./assets/sticker-flame.png" width="165" alt="Monochrome ink flame sticker" />
     </td>
   </tr>
 </table>

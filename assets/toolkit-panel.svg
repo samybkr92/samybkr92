@@ -1,62 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="568" viewBox="0 0 1200 568" role="img" aria-labelledby="tk-t tk-d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="558" viewBox="0 0 1200 558" role="img" aria-labelledby="tk-t tk-d">
   <title id="tk-t">Toolkit</title>
-  <desc id="tk-d">Languages: TypeScript, JavaScript, Python. Frontend: React, Next.js, Vite, Tailwind CSS. Data and API: PostgreSQL, Prisma, SQLite, Supabase, Node.js. Craft: Figma, Blender, Git, Vercel, Notion.</desc>
+  <desc id="tk-d">Languages: TypeScript, JavaScript, Python. Frontend: React, Next.js, Vite, Tailwind CSS. Data and API: PostgreSQL, Prisma, SQLite, Supabase, Node.js. Craft and Ops: Figma, Blender, Git, Vercel, Notion.</desc>
   <defs>
     <linearGradient id="tk-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090a10"/>
-      <stop offset="100%" stop-color="#11121d"/>
+      <stop offset="0%" stop-color="#09090a"/>
+      <stop offset="100%" stop-color="#121214"/>
     </linearGradient>
-    <linearGradient id="tk-top" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#06b6d4"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
-    </linearGradient>
-    <radialGradient id="tk-glow" cx="0.88" cy="0.18" r="0.55">
-      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#090a10" stop-opacity="0"/>
-    </radialGradient>
     <pattern id="tk-dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#818cf8" opacity="0.22"/>
+      <circle cx="2" cy="2" r="1" fill="#71717a" opacity="0.22"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="1198" height="566" rx="16" fill="url(#tk-bg)" stroke="#2a2d42" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1198" height="566" rx="16" fill="url(#tk-glow)"/>
-  <rect x="820" y="1" width="379" height="566" rx="16" fill="url(#tk-dots)" opacity="0.45"/>
-  <rect x="64" y="1" width="1072" height="3.5" rx="1.75" fill="url(#tk-top)"/>
+  <rect x="1" y="1" width="1198" height="556" rx="14" fill="url(#tk-bg)" stroke="#27272a" stroke-width="1.4"/>
+  <rect x="820" y="1" width="379" height="556" rx="14" fill="url(#tk-dots)" opacity="0.38"/>
 
   <!-- Header -->
-  <rect x="64" y="44" width="4" height="46" rx="2" fill="url(#tk-top)"/>
-  <text x="84" y="59" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.8">STACK / 01—04</text>
-  <text x="84" y="108" fill="#f4f4f5" font-family="Futura, 'Avenir Next', -apple-system, sans-serif" font-size="42" font-weight="600" letter-spacing="-0.5">Toolkit</text>
-  <rect x="988" y="54" width="148" height="32" rx="16" fill="#131524" stroke="#2d3149" stroke-width="1.2"/>
-  <text x="1062" y="74" text-anchor="middle" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6">17 TOOLS</text>
-  <line x1="64" y1="138" x2="1136" y2="138" stroke="#222536" stroke-width="1"/>
+  <rect x="64" y="44" width="3.5" height="44" rx="1.5" fill="#d4d4d8"/>
+  <text x="82" y="59" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2.6">STACK / 01—04</text>
+  <text x="82" y="106" fill="#fafafa" font-family="Futura, 'Avenir Next', -apple-system, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.5">Toolkit</text>
+  <rect x="998" y="54" width="138" height="30" rx="15" fill="#141416" stroke="#2e2e33" stroke-width="1.1"/>
+  <text x="1067" y="73.5" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.6">17 TOOLS</text>
+  <line x1="64" y1="136" x2="1136" y2="136" stroke="#222226" stroke-width="1"/>
 
-  <!-- Row 1 -->
-  <text x="64" y="203" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.8">01</text>
-  <text x="98" y="203" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">LANGUAGES</text>
-  <rect x="330" y="174" width="162" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="350" cy="197" r="4.5" fill="#3b82f6"/><text x="364" y="203" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">TypeScript</text><rect x="504" y="174" width="162" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="524" cy="197" r="4.5" fill="#eab308"/><text x="538" y="203" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">JavaScript</text><rect x="678" y="174" width="118" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="698" cy="197" r="4.5" fill="#38bdf8"/><text x="712" y="203" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Python</text>
-  <line x1="64" y1="240" x2="1136" y2="240" stroke="#1c1f2e" stroke-width="1"/>
+  <text x="64" y="201" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">01</text>
+  <text x="96" y="201" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2">LANGUAGES</text>
+  <rect x="320" y="174" width="143.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="391.5" y="201.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">TypeScript</text><rect x="475.0" y="174" width="143.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="546.5" y="201.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">JavaScript</text><rect x="630.0" y="174" width="101.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="680.5" y="201.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Python</text>
+  <line x1="64" y1="238" x2="1136" y2="238" stroke="#1c1c20" stroke-width="1"/>
 
-  <!-- Row 2 -->
-  <text x="64" y="289" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.8">02</text>
-  <text x="98" y="289" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">FRONTEND</text>
-  <rect x="330" y="260" width="107" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="350" cy="283" r="4.5" fill="#22d3ee"/><text x="364" y="289" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">React</text><rect x="449" y="260" width="129" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="469" cy="283" r="4.5" fill="#e4e4e7"/><text x="483" y="289" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Next.js</text><rect x="590" y="260" width="104" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="610" cy="283" r="4.5" fill="#a78bfa"/><text x="624" y="289" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Vite</text><rect x="706" y="260" width="184" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="726" cy="283" r="4.5" fill="#06b6d4"/><text x="740" y="289" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Tailwind CSS</text>
-  <line x1="64" y1="326" x2="1136" y2="326" stroke="#1c1f2e" stroke-width="1"/>
+  <text x="64" y="285" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">02</text>
+  <text x="96" y="285" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2">FRONTEND</text>
+  <rect x="320" y="258" width="100" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="370.0" y="285.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">React</text><rect x="432" y="258" width="111.5" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="487.75" y="285.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Next.js</text><rect x="555.5" y="258" width="100" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="605.5" y="285.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Vite</text><rect x="667.5" y="258" width="164.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="749.5" y="285.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Tailwind CSS</text>
+  <line x1="64" y1="322" x2="1136" y2="322" stroke="#1c1c20" stroke-width="1"/>
 
-  <!-- Row 3 -->
-  <text x="64" y="375" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.8">03</text>
-  <text x="98" y="375" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">DATA &amp; API</text>
-  <rect x="330" y="346" width="162" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="350" cy="369" r="4.5" fill="#60a5fa"/><text x="364" y="375" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">PostgreSQL</text><rect x="504" y="346" width="118" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="524" cy="369" r="4.5" fill="#818cf8"/><text x="538" y="375" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Prisma</text><rect x="634" y="346" width="118" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="654" cy="369" r="4.5" fill="#38bdf8"/><text x="668" y="375" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">SQLite</text><rect x="764" y="346" width="140" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="784" cy="369" r="4.5" fill="#34d399"/><text x="798" y="375" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Supabase</text><rect x="916" y="346" width="129" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="936" cy="369" r="4.5" fill="#84cc16"/><text x="950" y="375" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Node.js</text>
-  <line x1="64" y1="412" x2="1136" y2="412" stroke="#1c1f2e" stroke-width="1"/>
+  <text x="64" y="369" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">03</text>
+  <text x="96" y="369" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2">DATA &amp; API</text>
+  <rect x="320" y="342" width="143.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="391.5" y="369.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">PostgreSQL</text><rect x="475.0" y="342" width="101.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="525.5" y="369.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Prisma</text><rect x="588.0" y="342" width="101.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="638.5" y="369.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">SQLite</text><rect x="701.0" y="342" width="122.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="762.0" y="369.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Supabase</text><rect x="835.0" y="342" width="111.5" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="890.75" y="369.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Node.js</text>
+  <line x1="64" y1="406" x2="1136" y2="406" stroke="#1c1c20" stroke-width="1"/>
 
-  <!-- Row 4 -->
-  <text x="64" y="461" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.8">04</text>
-  <text x="98" y="461" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">CRAFT &amp; OPS</text>
-  <rect x="330" y="432" width="107" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="350" cy="455" r="4.5" fill="#a78bfa"/><text x="364" y="461" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Figma</text><rect x="449" y="432" width="129" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="469" cy="455" r="4.5" fill="#f97316"/><text x="483" y="461" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Blender</text><rect x="590" y="432" width="104" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="610" cy="455" r="4.5" fill="#fb7185"/><text x="624" y="461" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Git</text><rect x="706" y="432" width="118" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="726" cy="455" r="4.5" fill="#f4f4f5"/><text x="740" y="461" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Vercel</text><rect x="836" y="432" width="118" height="46" rx="10" fill="#121420" stroke="#282b3f" stroke-width="1.2"/><circle cx="856" cy="455" r="4.5" fill="#d4d4d8"/><text x="870" y="461" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Notion</text>
+  <text x="64" y="453" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">04</text>
+  <text x="96" y="453" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2">CRAFT &amp; OPS</text>
+  <rect x="320" y="426" width="100" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="370.0" y="453.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Figma</text><rect x="432" y="426" width="111.5" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="487.75" y="453.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Blender</text><rect x="555.5" y="426" width="100" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="605.5" y="453.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Git</text><rect x="667.5" y="426" width="101.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="718.0" y="453.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Vercel</text><rect x="780.5" y="426" width="101.0" height="44" rx="8" fill="#141416" stroke="#2c2c30" stroke-width="1.1"/><text x="831.0" y="453.5" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Notion</text>
 
-  <!-- Footer -->
-  <line x1="64" y1="508" x2="1136" y2="508" stroke="url(#tk-top)" stroke-opacity="0.55" stroke-width="1.5"/>
-  <text x="64" y="538" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="2">FULL-STACK  ·  INTERFACES  ·  3D &amp; PWA</text>
-  <text x="1136" y="538" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="2">BÉJAÏA, DZ</text>
+  <line x1="64" y1="498" x2="1136" y2="498" stroke="#2e2e33" stroke-width="1"/>
+  <text x="64" y="528" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">FULL-STACK  ·  IOT  ·  AUTOMATION</text>
+  <text x="1136" y="528" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">BÉJAÏA, DZ</text>
 </svg>
