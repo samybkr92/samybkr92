@@ -34,7 +34,7 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/samybkr92/AKIRA">AKIRA</a> (<a href="https://akira-snowy-delta.vercel.app">live</a>)
     &nbsp;·&nbsp;
-    <a href="https://github.com/samybkr92/Cadence">Cadence</a> (<a href="https://cadence-rho-lovat.vercel.app">live</a>)
+    <a href="https://github.com/samybkr92/Cadence">Cadence</a> (<a href="https://withcadence.vercel.app">live</a>)
     &nbsp;·&nbsp;
     <a href="https://github.com/samybkr92/Raserz">Raserz</a> (<a href="https://raserz.vercel.app">live</a>)
     &nbsp;·&nbsp;
